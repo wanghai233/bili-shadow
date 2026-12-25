@@ -1,16 +1,16 @@
 {
   "manifest_version": 3,
-  "name": "B站影子跟读助手",
-  "version": "1.0.0",
-  "description": "鼠标点击即可倒退 1s/2s，支持滚轮倒退、双击倒退、微速播放，方便影子跟读练习。",
+  "name": "影子跟读助手 · B站与 YouTube",
+  "version": "2.0.0",
+  "description": "用鼠标倒退、暂停、慢放和跟读。控制条可拖动，收起后恢复播放器原有操作。",
   "permissions": ["storage"],
-  "content_scripts": [
-    {
-      "matches": ["https://www.bilibili.com/*"],
-      "js": ["content.js"],
-      "css": ["content.css"],
-      "run_at": "document_idle",
-      "all_frames": false
-    }
-  ]
+  "content_scripts": [{
+    "matches": [
+      "https://www.bilibili.com/*",
+      "https://www.youtube.com/*"
+    ],
+    "js": ["content.js"],
+    "css": ["content.css"],
+    "run_at": "document_idle"
+  }]
 }
